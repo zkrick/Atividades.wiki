@@ -51,7 +51,7 @@
     <ol>
       <li>Antônio Henrique Dias Neto
         <ul>
-          <li>Idade: 20anos</li>
+          <li>Idade: 20 anos</li>
           <li>E-mail: henrique.neto@rede.ulbra.br</li>
         </ul>
       </li>
