@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Currículo - Antônio Henrique Dias Neto</title>
   <style>
     body {
@@ -51,7 +51,36 @@
     <ol>
       <li>Antônio Henrique Dias Neto
         <ul>
-          <li>Idade: 20 anos</li>
+          <li>Idade: 20</li>
           <li>E-mail: henrique.neto@rede.ulbra.br</li>
         </ul>
       </li>
+      <li>Experiência
+        <ol type="a">
+          <li>Onde Trabalhou
+            <ul>
+              <li>JH IMPORTADOS</li>
+            </ul>
+          </li>
+          <li>Gastos de Referência
+            <ul>
+              <li>Contato 1: 63 98403-5492</li>
+            </ul>
+          </li>
+        </ol>
+      </li>
+      <li>Formação
+        <ul>
+          <li>Nível Médio</li>
+          <li>Nível Superior
+            <ul>
+              <li>Completo</li>
+              <li>Incompleto</li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+</body>
+</html>
