@@ -71,8 +71,8 @@
       </li>
       <li>Formação
         <ul>
-          <li>Nível Médio</li>
-          <li>Nível Superior
+          <->Nível Médio</li>
+          <->Nível Superior
             <ul>
               <li>Completo</li>
               <li>Incompleto</li>
